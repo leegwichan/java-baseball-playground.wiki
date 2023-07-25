@@ -5,6 +5,5 @@
 - 코드 개선 사항
   - class Naming을 실제 제품에서 사용하는 용어로 바꾸기
     - ex) RandomNotOverlappedNumberGenerator -> BaseballNumberGenerator
-  - Sonarlint에서 제안하는 문제 고치기
   - Enum == 기호 개선
     - enum에 method를 구현하여 호출을 통해 판단할 것
